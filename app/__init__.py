@@ -1,0 +1,1 @@
+"""Small Wallet API package."""
